@@ -66,7 +66,7 @@ public class KeyboxDataPreference extends Preference {
 
         deleteButton.setOnClickListener(v -> {
             Settings.Secure.putString(getContext().getContentResolver(),
-                    Settings.Secure.KEYBOX_DATA, null);
+                    Settings.Secure.SPOOF_TRICKYSTORE_KEYBOX, null);
             Toast.makeText(getContext(), R.string.personalise_keybox_cleared,
                     Toast.LENGTH_SHORT).show();
             callChangeListener(null);
@@ -103,7 +103,7 @@ public class KeyboxDataPreference extends Preference {
             }
 
             Settings.Secure.putString(getContext().getContentResolver(),
-                    Settings.Secure.KEYBOX_DATA, xml);
+                    Settings.Secure.SPOOF_TRICKYSTORE_KEYBOX, xml);
             Toast.makeText(getContext(), R.string.personalise_keybox_loaded,
                     Toast.LENGTH_SHORT).show();
             callChangeListener(xml);

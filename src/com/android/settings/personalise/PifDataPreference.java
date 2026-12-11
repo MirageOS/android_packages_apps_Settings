@@ -66,7 +66,7 @@ public class PifDataPreference extends Preference {
 
         deleteButton.setOnClickListener(v -> {
             Settings.Secure.putString(getContext().getContentResolver(),
-                    Settings.Secure.PIF_DATA, null);
+                    Settings.Secure.SPOOF_PIF_CONFIG, null);
             Toast.makeText(getContext(), R.string.personalise_pif_cleared,
                     Toast.LENGTH_SHORT).show();
             callChangeListener(null);
@@ -108,7 +108,7 @@ public class PifDataPreference extends Preference {
             }
 
             Settings.Secure.putString(getContext().getContentResolver(),
-                    Settings.Secure.PIF_DATA, json);
+                    Settings.Secure.SPOOF_PIF_CONFIG, json);
             Toast.makeText(getContext(), R.string.personalise_pif_loaded,
                     Toast.LENGTH_SHORT).show();
             callChangeListener(json);
